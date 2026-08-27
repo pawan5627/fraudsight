@@ -11,6 +11,6 @@ explanations, and semantic similarity search over flagged transactions.
 - Python/FastAPI — anomaly detection model + LLM explanations
 - Kafka — async event streaming between services
 - PostgreSQL + pgvector — persistence + semantic search
-- AWS — deployment target
+- GCP — deployment target
 
 More details coming as the project progresses.
